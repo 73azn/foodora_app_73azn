@@ -70,6 +70,7 @@ flutter:
     - assets/img/cknburger.png
     - assets/img/zinger.png
     - assets/img/pizza1.png
+    - assets/img/food.webp
   #   - images/a_dot_ham.jpeg
 
   # An image asset can refer to one or more resolution-specific "variants", see

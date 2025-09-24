@@ -42,6 +42,14 @@ class AuthScreenState extends State<AuthScreen>
 
                 shape: BoxShape.circle,
               ),
+              child: ClipOval(
+              
+                child: Image.asset(
+                  "assets/img/food.webp",
+                  opacity: AlwaysStoppedAnimation(0.1),
+              
+                ),
+              ),
             ),
           ),
           Positioned(
